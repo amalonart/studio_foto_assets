@@ -52,6 +52,9 @@ class TestSpec1SlideFocus(unittest.TestCase):
             self.assertEqual(r.returncode, 0, r.stderr)
             after = (assets / 'slideFocus.ts').read_text(encoding='utf-8')
             self.assertIn("    '99-test-slajd.webp': '30% 50%',", after)
+            for line in before.split('\n'):
+                if line.startswith("    '"):
+                    self.assertIn(line, after.split('\n'), 'existing entries must survive')
             comment = re.match(r'/\*.*?\*/', before, re.S).group(0)
             self.assertTrue(after.startswith(comment), 'doc comment must stay intact')
 
