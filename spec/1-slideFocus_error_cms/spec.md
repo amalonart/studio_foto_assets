@@ -1,7 +1,7 @@
 ---
 spec-id: 1-slideFocus_error_cms
 type: bug
-status: approved
+status: done
 branch: bug/spec-1-slidefocus-cms-cache
 related-spec: none
 ---
@@ -44,3 +44,4 @@ Confidence: high on the mechanism (code read), medium-high on the trigger (fits 
 
 ## Changelog
 - 2026-12-02: created (bug, approved).
+- 2026-12-02: T1 implemented; status done.
