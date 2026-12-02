@@ -1,6 +1,7 @@
 /**
  * Start slides: horizontal object-position on portrait (mobile) screens, so the
  * crop keeps the people in frame. Keys = file names in start/ (assets dir). Missing file -> centered.
+ * Edited in Sveltia CMS (Ustawienia) or via start/name.md (4th column).
  */
 const slideFocus: Record<string, string> = {
     '01-para-na-skalistym-klifie-nad-oceanem-o-zachodzie-slonca.webp': '53% 50%',

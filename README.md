@@ -137,6 +137,7 @@ KONTROLA: każdy wiersz ma dokładnie 2 znaki "|", nowe nazwy idą kolejno od ST
 - Liczba nowych wpisów w `altText.ts` = liczba nowych plików w `full/` (dla start: w `start/`).
 - W głównym katalogu (`portfolio/`, `gallery/<folder>/`) nie ma już zdjęć, tylko `.md`.
 - Zrób `git pull`, bo GitHub dodaje własny commit.
+- CMS (`/admin/`) pokazuje błąd „`<plik> could not be read`” przy edycji pliku (np. `slideFocus.ts`): przeglądarka trzyma starą kopię pliku z pamięci podręcznej Sveltia. Wyczyść dane strony `/admin/` (DevTools → Application → Clear site data) i zaloguj się ponownie albo zmień dowolny znak w tym pliku i wrzuć do github.
 
 ## 8. Automatyczna zmiana nazw (`name.md`)
 - `name.md` leży w katalogu prefiksu, razem z nowymi zdjęciami: `start/`, `portfolio/` albo `gallery/<folder>/` (nie w `full/`).
