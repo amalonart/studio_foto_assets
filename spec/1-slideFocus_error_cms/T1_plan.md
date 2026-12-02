@@ -2,7 +2,7 @@
 name: T1 fix slideFocus.ts CMS "could not be read"
 spec: 1-slideFocus_error_cms
 task: T1
-status: created
+status: in-progress
 branch: bug/spec-1-slidefocus-cms-cache
 base: 5cabbf1
 ---
